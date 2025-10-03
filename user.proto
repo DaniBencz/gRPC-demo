@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+package user;
+
+// The service definition - like an interface
+service UserService {
+  // Simple request-response RPC
+  rpc GetUser (GetUserRequest) returns (User);
+  
+  // Server streaming RPC - returns multiple users over time
+  rpc StreamUsers (StreamUsersRequest) returns (stream User);
+}
+
+// Request message for GetUser
+message GetUserRequest {
+  string id = 1;  // Field number 1
+}
+
+// Request for StreamUsers (empty in this case)
+message StreamUsersRequest {}
+
+// The User data structure
+message User {
+  string id = 1;
+  string name = 2;
+  string email = 3;
+  int32 age = 4;
+}

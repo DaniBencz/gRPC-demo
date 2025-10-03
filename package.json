@@ -1,0 +1,21 @@
+{
+  "name": "grpc-demo",
+  "version": "1.0.0",
+  "description": "**The Contract (user.proto):** - Defines the API interface - services, methods, and data structures - Both client and server load this file to understand the contract - `syntax = \"proto3\"` is the current version - Field numbers (like `= 1`) are for binary serialization (never change these once deployed)",
+  "main": "client.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.0",
+    "@grpc/proto-loader": "^0.8.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
